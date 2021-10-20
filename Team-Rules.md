@@ -15,7 +15,7 @@
 * className을 만들때도 부모태그의 네임이 className="div1"일경우 자식의 경우 div1-ex 또여기서 자식이 발생할경우 div1-ex-ex 등으로 지 
   정해줍니다.
 
-#깃 규칙:
+# 깃 규칙:
  * 커밋할때 정확하게 예 loginPage의 캐치에러의 무엇을 고쳤습니다. 
  * 브랜치를 기능별로 나눠서 관리해주기 login logout mainpage 등
  * pr할떄 팀장에게 보고 같이 확인하면서 Merge
