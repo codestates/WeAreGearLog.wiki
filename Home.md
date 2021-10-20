@@ -76,6 +76,8 @@
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
+##데이터베이스 스키마
+![2021-10-19_11 30 23](https://user-images.githubusercontent.com/81807542/138015878-261c6456-5ed2-4ce4-9696-954e02fc787b.png)
 
 
 <!-- CONTACT -->
