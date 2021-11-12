@@ -1,10 +1,4 @@
-<!-- PROJECT LOGO -->
-<br />
-<div align="center">
-  <a href="https://github.com/othneildrew/Best-README-Template">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
-  </a>
-</div>
+![2021-11-11_10 20 00](https://user-images.githubusercontent.com/81807542/141433426-44762ce2-ec03-41d6-b1bd-aa8ef32b8543.png)
 
 
 
