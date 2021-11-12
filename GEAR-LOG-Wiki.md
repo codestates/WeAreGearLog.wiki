@@ -1,34 +1,21 @@
-![2021-11-11_10 20 00](https://user-images.githubusercontent.com/81807542/141433426-44762ce2-ec03-41d6-b1bd-aa8ef32b8543.png)
-
-
-
-
-
 ## 프로젝트 소개
-<!-- 
-[![Product Name Screen Shot][product-screenshot]](https://example.com) -->
-## GearLog
+![2021-11-11_10 20 00](https://user-images.githubusercontent.com/81807542/141426629-c69f7222-30fc-469c-95ad-aa6159a216a6.png)
 
-* 요즘 개인 장소 꾸미기는
-특히 개인의 사무환경이나 관심 있는 사람들이 많아지며 pc에 관심이 더욱더 많아지고있고 개발사 또한 다양한 기능을 추가하며 사용자의 패턴을 파악해 멋지고 좋은 기기들을 출시해내고있지만 사람들이 주변기기에 많은 관심
-을 가져가고있지만, 키보드만해도 청축 적축 흑축 등 다양한 키감의 패턴이 있으며,
-다양한 기기들 또한 게이밍 사무용등 카테코리가 세분화되서 나눠지고 있습니다. 그래서 무엇을 선택해야 될지 모를 때 커뮤니티의 도움을 받아 정보를 얻곤하지만 한눈에 보기가 힘든 곳이 많습니다. 우리 GearLog에서는 인기 있는 제조사와 아이템들을 분야별로 나눠놓고 쉽게 나의 취향을 찾을 수 있게끔 도와주는 사이트이며 더불어 중고거래와 아이템들의 정보를 서로 공유할수있는 서비스입니다 많은 사람들이 이용하면서 자기 자신에 어울리는 아이템들을 쉽게 정보를 알아볼 수 있도록 정보를 제공합니다.
+# GearLog
 
+- **팀 명 :** Art of Code
+- **프로젝트 명 :** Gear log
+- **프로젝트 형태 :** 수강생 프로젝트
+- **배포 링크 :**
+## 프로젝트 소개
 
+- PC를 사용하는 환경에서 사람들이 PC주변기기에 많은 관심을 가지고 있고, 주변기기 또한 종류가 많으며, 사무용, 게이밍용 등 여러가지 카테고리가 세분화로 나눠지고 있습니다. 한눈에 정보를 알아볼수 있는 정보 커뮤니티 공간을 만들어서 한눈에 쉽게 정보를 알아볼수 있는 Gear log 커뮤니티를 만들었습니다.
+- 프로게이머 선수들이 사용하는 장비를 알고 싶나요? 게임단 로고를 눌러보시면 쉽게 보실 수 있습니다!😃
+- 어떤 키보드, 마우스, 헤드셋 등 어떤 제품에 대한 후기가 궁금하시면 제품 리뷰 메뉴로 가시면 쉽게 보실 수 있습니다.
+- ⌨️장비에 대한 정보 공유와 의견을 나누고 싶으시면 게시판 기능을 이용해주세요!😃
+- 내가 사용하던 제품을 판매하고 싶나요? 중고거래 게시판과 채팅 기능을 이용해주세요!😃
 
-## used Stack
-* [Node.js](https://nodejs.org/) 
-* [React.js](https://reactjs.org/)
-* [Styled-components](https://styled-components.com/)
-* [Sequelize](https://sequelize.org/)
-* [mySQL](https://www.mysql.com/)
-* [Rds](https://aws.amazon.com/)
-* [express](https://expressjs.com/ko/)
-* [Socket.io](https://socket.io/)
-* [Redux](https://ko.redux.js.org/)
-* [Axios](https://www.axios.com/)
-
-## 팀 멤버
+# 팀 멤버
 
 |역할|이름|포지션|
 |------|---|---|
@@ -43,6 +30,25 @@
 
 
 
+
+## 사용스택 및 스택 아키텍처
+
+- [Node.js](https://nodejs.org/)
+- CSS
+- [React.js](https://reactjs.org/)
+- [Styled-components](https://styled-components.com/)
+- [Sequelize](https://sequelize.org/)
+- [mySQL](https://www.mysql.com/)
+- [Rds](https://aws.amazon.com/)
+- [express](https://expressjs.com/ko/)
+- [Socket.io](https://socket.io/)
+- [Redux](https://ko.redux.js.org/)
+- [Axios](https://www.axios.com/)
+
+
+
+
+
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 
@@ -51,9 +57,14 @@
 ![2021-10-19_2 58 26](https://user-images.githubusercontent.com/81807542/138013131-ee6160d7-a16a-4472-b017-f5b38866f08b.png)
 
 
-## 워크프레임
- ![스크린샷 2021-10-20 오전 10 35 27](https://user-images.githubusercontent.com/81807542/138013368-0520540c-9932-48b1-9e46-d2a7c2265247.png)
+## 와이어프레임
+![스크린샷 2021-11-12 오후 5 04 54](https://user-images.githubusercontent.com/81807542/141432470-e7b73a52-9499-43dd-9371-f74e08bde722.png)
 
+## 플로우차트
+<img width="768" alt="약간의 본문 텍스트 추가" src="https://user-images.githubusercontent.com/81807542/138022705-37dd4b15-79f2-4c34-b713-442da6fdbcbb.png">
+
+##데이터베이스 스키마
+![2021-10-19_11 30 23](https://user-images.githubusercontent.com/81807542/138015878-261c6456-5ed2-4ce4-9696-954e02fc787b.png)
 
 
 <p align="right">(<a href="#top">back to top</a>)</p>
@@ -63,14 +74,12 @@
 <!-- LICENSE -->
 ## Api Docs
 
-* user(회원정보) : https://raidi9069.gitbook.io/gearlog-1/reference/api-reference/user
-* post(게시글): https://raidi9069.gitbook.io/gearlog-1/reference/api-reference/post
-* message(채팅_메시지) : https://raidi9069.gitbook.io/gearlog-1/reference/api-reference/message
+* get : https://raidi9069.gitbook.io/gearlog-1/reference/api-reference/user
+* post: https://raidi9069.gitbook.io/gearlog-1/reference/api-reference/post
+* message : https://raidi9069.gitbook.io/gearlog-1/reference/api-reference/message
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-##데이터베이스 스키마
-![2021-10-19_11 30 23](https://user-images.githubusercontent.com/81807542/138015878-261c6456-5ed2-4ce4-9696-954e02fc787b.png)
 
 
 <!-- CONTACT -->
@@ -88,13 +97,14 @@ Project Link: [https://github.com/your_username/repo_name](https://github.com/yo
 
 
 
-
-
 ## 감사의 말
 
 우리 페이지를 방문해 주셔서 감사합니다! 
 
 
 <p align="right">(<a href="#top">back to top</a>)</p>
+
+
+
 
 
