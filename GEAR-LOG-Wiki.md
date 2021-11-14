@@ -65,7 +65,8 @@
 
 ## 데이터베이스 스키마
 
-![2021-11-14_8 59 33](https://user-images.githubusercontent.com/81807542/141679983-a4c89999-46d6-491a-8233-d676660716d0.png)
+![스크린샷 2021-11-14 오후 9 02 46](https://user-images.githubusercontent.com/81807542/141680214-1a950755-feda-4569-a9bf-6ea6471b3d15.png)
+
 
 
 
