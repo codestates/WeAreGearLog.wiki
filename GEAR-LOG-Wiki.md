@@ -64,6 +64,7 @@
 <img width="768" alt="약간의 본문 텍스트 추가" src="https://user-images.githubusercontent.com/81807542/138022705-37dd4b15-79f2-4c34-b713-442da6fdbcbb.png">
 
 ##데이터베이스 스키마
+
 ![2021-11-14_8 59 33](https://user-images.githubusercontent.com/81807542/141679983-a4c89999-46d6-491a-8233-d676660716d0.png)
 
 
